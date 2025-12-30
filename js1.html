@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let name = prompt("Enter your Name : ");
+
+    function greeting(){
+        alert("Welcome");
+    }
+    greeting();
+    </script>
+    <!-- task 2 -->
+     <script>
+        let num =prompt("Enter a number:");
+        if (num >0){
+            alert("positive Number");
+        }    
+        else if(num<0){
+            alert("Nrgative Number");
+        }
+        else{
+            alert("Zero");
+        }
+        
+    </script> 
+    <!-- task3 -->
+     <script>
+     let total=prompt("Enter total classes:");
+        let attended=prompt("Enter attended classes:");
+        let attendance=(attended/total)*100;
+        if (attendance>=75){
+            alert("you are eligible for exam");
+        }
+        else{
+            alert("you are not eligibile for exam");
+        }
+
+        </script>
+        <!-- task4 -->
+         <script>
+        let a = prompt("Enter first number:");
+        let b = prompt("Enter second number:");
+        let c = prompt("Enter third number:");
+
+        if (a > b && a > c) {
+        alert("Largest is " + a);
+        } 
+        else if (b > a && b > c) {
+        alert("Largest is " + b);
+        } 
+        else {
+        alert("Largest is " + c);
+        }
+
+    </script> 
+    <!-- task5 -->
+     <script>
+   let t = Number(prompt("Enter Number "));
+    for(let i=1;i<=10;i++){
+    console.log(i +"*" +t +"= "+i*t);
+} 
+</script>
+    <!-- task6 -->
+     <script>
+        let num = Number(prompt("Enter Limit "));
+let a=0;
+function sum(){
+    for(let i=0;i<=num;i++){
+        a+=i
+    }
+    alert(a);
+}
+sum();
+    </script>
+    <!-- task 7 -->
+     <script>
+        let p1= prompt("Enter Password ");
+let a1=p1.length;
+let p2 ="lal@123"
+let a2=p2.length;
+if(p1===p2 && a1==a2 ){
+    alert("Valid");
+}
+else{
+    alert("Invalid");
+}
+    </script>
+    <!-- task8 -->
+     <script>
+        let mark = Number(prompt("Enter mark "));
+
+if(mark>=75 && mark<=100){
+    alert("A Grade")
+}
+else if(mark>=60 && mark<=74){
+    alert("B Grade")
+}
+else if(mark>=50 && mark<=59){
+    alert("C Grade")
+}
+else if(mark>=0 && mark<=49){
+    alert("fail");
+}
+else{
+    alert("Invalid Mark");
+}
+
+    </script>
+    <!-- task9 -->
+     <script>
+        let n1 = Number(prompt("Enter Number "));
+let n2 = Number(prompt("Enter Number "));
+let n3 = Number(prompt("Enter Number "));
+
+if(n1>n2 && n1>n3){
+    alert("n1 is Greater");
+}
+else if(n2>n1 && n2>n3){
+    alert("n2 is Greater");
+}
+else{
+    alert("n3 is Greater");
+}
+    </script>
+    <!-- task10 -->
+     <script>
+        let u1 = prompt("Enter Username ");
+let p1 = prompt("Enter Password ");
+
+u2="Lal";
+p2="123";
+
+if(u1===u2 && p1===p2){
+    alert("Success");
+}
+else{
+    alert("Error");
+}
+    </script>
+    <!-- task11 -->
+     <script>
+            let n = Number(prompt("Enter number "));
+        let a=0
+        while(n!=0){
+        let d=n%10;
+        a=a*10+d;
+        n=parseInt(n/10);
+    }
+    console.log(a);
+    </script>
+    <!-- task13 -->
+     <script>
+        let a = Number(prompt("Enter principle "));
+        let b = Number(prompt("Enter rate of interest "));
+        let c = Number(prompt("Enter time "));
+
+        let total = (a*b*c)/100;
+        alert(total);
+    </script>
+    <!-- task12 -->
+     <script>
+        let a = Number(prompt("Enter Number "));
+        let guess = 60;
+        if(a>guess){
+            alert("Too high");
+        }
+        else if(a<guess){
+            alert("Too low");
+        }
+        else{
+            alert("Correct");
+        }
+    </script>
+    <!-- task 16 -->
+      <script>
+        let a = Number(prompt("Enter number"));
+        let c=0;
+        while(a!=0){
+           let d=a%10;
+            c+=1;
+            a=parseInt(a/10);
+        }
+        alert(c);
+    </script>
+    <!-- task 18 -->
+     <script>
+        let a = Number(prompt("Enter Number  "));
+        let b=0;
+        let c=0;
+            for(let i=0;i<=a;i++){
+            if(i%2==0){
+            b+=1;
+            }
+        else{
+            c+=1;
+            }
+        }   
+        alert(b);
+        alert(c);
+    </script>
+    <!-- task20 -->
+     <script>
+        a = confirm("Do you want to exit?");
+        if(confirm){
+            alert("Exit Success");
+        }
+        else{
+            alert("Exit unsuccess");
+        }
+    </script>
+    
+</body>
+</html>
